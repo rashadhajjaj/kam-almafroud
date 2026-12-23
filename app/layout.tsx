@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import AccountNav from '@/components/AccountNav';
 import './globals.css';
 
 export const metadata: Metadata={
@@ -16,6 +17,7 @@ export default function RootLayout({
  <body>
 
  <header className="top">
+
  <div className="wrap nav">
 
  <Link className="logo" href="/">
@@ -23,13 +25,10 @@ export default function RootLayout({
  <small>خلّ الأسعار تتنافس عليك</small>
  </Link>
 
- <nav>
- <Link href="/">قارن الأسعار</Link>
- <Link href="/user/login">دخول المستخدم</Link>
- <Link href="/login">دخول المورد</Link>
- </nav>
+ <AccountNav/>
 
  </div>
+
  </header>
 
  {children}
