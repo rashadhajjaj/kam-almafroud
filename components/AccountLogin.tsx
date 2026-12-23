@@ -174,7 +174,15 @@ export default function AccountLogin({role}:{role:AccountType}){
  </button>
 
  </form>
-
+<p style={{marginTop:15}}>
+  <Link href="/forgot-password"
+    style={{
+      color:'#162d37',
+      textDecoration:'underline'
+    }}>
+    نسيت كلمة المرور؟
+  </Link>
+</p>
  <p className="muted">لكل بريد إلكتروني نوع حساب واحد.</p>
 
  <Link className="btn ghost" href={loginPath(supplier?'buyer':'supplier')}>
